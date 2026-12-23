@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Varshini 👋
 
-<!--
-**varshinirayalla-wq/varshinirayalla-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | B.Tech Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm an enthusiastic AIML student interested in building intelligent applications and solving real-world problems using technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Machine Learning.
+- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
+- 💻 Working with Python and exploring full-stack development.
+- 🌱 Continuously learning and building practical projects.
+- 🎯 Aspiring to become an AI/ML Engineer.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, Java
+- **AI/ML:** Machine Learning, Deep Learning
+- **Frameworks & Tools:** Django, Git, GitHub, KNIME
+- **Currently Exploring:** Generative AI, RAG and Agentic AI
+
+### 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| ML Project | Machine Learning project |
+| Shivohini AI RAG | AI and Retrieval-Augmented Generation |
+| AutoStream Agentic Workflow | Agentic AI workflow |
+| Elevance Skills Full Stack | Full-stack development |
+| Python Project | Python-based project |
+| KNIME Project | Data analytics using KNIME |
+
+### 💼 Experience
+
+- AI-related project and development internship experience.
+- Full-stack development internship experience.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/varshinirayalla-wq
+
+Thanks for visiting my profile! 😊
